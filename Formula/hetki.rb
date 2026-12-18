@@ -1,8 +1,8 @@
 class Hetki < Formula
   desc "Navigate tmux sessions and save reusable workspaces"
   homepage "https://github.com/MuhametSmaili/hetki"
-  url "https://github.com/MuhametSmaili/hetki/archive/refs/tags/v0.7.0.tar.gz"
-  sha256 "b33687854f0e3bf4d6095c3c8939d5a9ee4e3684db6f8e239ae755072a7f8bf6"
+  url "https://github.com/MuhametSmaili/hetki/archive/refs/tags/v0.7.1.tar.gz"
+  sha256 "2c018d7dbf0f2b6888d2c6c2c88fd657215ed15a59ecb833123c84947ddd9b7d"
   license "MIT"
   head "https://github.com/MuhametSmaili/hetki.git", branch: "main"
 
